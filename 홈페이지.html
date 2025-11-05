@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>성격 테스트 - 맞춤 공부법</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="container">
+			<div class="header-image-wrap">
+				<img src="이미지.webp" alt="header image" class="header-image">
+			</div>
+			<h1>성격 테스트로 나에게 맞는 공부법 찾기</h1>
+		<p class="intro">간단한 문항에 답하면 당신의 성격 유형을 분석해 맞춤 공부법을 제안합니다.(제안된 공부법은 100% 맞는 것이 아니며 사람마다 다를 수 있습니다.) 솔직하게 답해주세요.</p>
+
+		<form id="quiz" class="quiz">
+			<div id="questions"></div>
+			<div class="actions">
+				<button type="button" id="resetBtn" class="btn secondary">초기화</button>
+				<button type="button" id="submitBtn" class="btn primary">결과 보기</button>
+			</div>
+		</form>
+
+		<section id="result" class="result hidden">
+			<h2>결과</h2>
+			<div id="resultText"></div>
+			<h3>추천 공부법</h3>
+			<div id="advice"></div>
+			<button id="closeResult" class="btn primary">다시하기</button>
+		</section>
+
+		<!-- 솔직도 확인 모달 -->
+		<div id="honestyModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="honestyTitle">
+		  <div class="modal-content">
+		    <h3 id="honestyTitle">정말 솔직히 대답하신건가요?</h3>
+		    <p>모든 문항에 같은 답변을 반복 선택하신 것 같아요. 결과의 정확도를 위해 다시 확인해 주세요.</p>
+		    <div class="modal-actions">
+		      <button id="honestyYes" class="btn primary">예</button>
+		      <button id="honestyNo" class="btn secondary">아니요</button>
+		    </div>
+		  </div>
+		</div>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
